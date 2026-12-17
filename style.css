@@ -707,3 +707,66 @@ img {
         height: auto;
     }
 }
+
+
+
+/* =================================
+   AJUSTES DOS NOVOS PROJETOS
+================================= */
+
+/* Imagem do formulário e vídeo do Herói de Chamas */
+.project-card > .project-image-full,
+.project-card > .project-video {
+    display: block;
+    width: 100%;
+    height: 240px;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #090812;
+    border: none;
+}
+
+/* Vídeo */
+.project-card > .project-video {
+    background: #000;
+}
+
+/* Conteúdo dos projetos */
+.project-content {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+
+/* Títulos */
+.project-content h3 {
+    color: var(--text);
+    line-height: 1.4;
+}
+
+/* Descrição */
+.project-content p {
+    color: var(--text-light);
+    line-height: 1.7;
+}
+
+/* Lista de funcionalidades */
+.project-points {
+    padding-left: 20px;
+    margin-bottom: 20px;
+    color: var(--text-light);
+    font-size: 0.88rem;
+}
+
+.project-points li {
+    margin-bottom: 8px;
+}
+
+/* Responsividade */
+@media (max-width: 700px) {
+    .project-card > .project-image-full,
+    .project-card > .project-video {
+        height: 210px;
+    }
+}
